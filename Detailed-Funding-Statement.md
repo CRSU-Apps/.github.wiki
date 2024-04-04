@@ -1,18 +1,11 @@
 # CRSU Apps
 ## Detailed Funding Statement
 
-The CRSU suite of evidence synthesis apps are currently overseen and (majority) funded by the **Evidence Synthesis Group @ CRSU** (NIHR153934). The CRSU Evidence Synthesis Group is one of the groups funded by the National Institute for Health and Care Research [(NIHR) Evidence Synthesis Programme](https://www.nihr.ac.uk/explore-nihr/funding-programmes/evidence-synthesis.htm). 
+The CRSU suite of evidence synthesis apps are primarily overseen and funded by the **Evidence Synthesis Group @ CRSU** (NIHR153934). The CRSU Evidence Synthesis Group is one of the groups funded by the National Institute for Health and Care Research [(NIHR) Evidence Synthesis Programme](https://www.nihr.ac.uk/explore-nihr/funding-programmes/evidence-synthesis.htm). 
 
 Additional funding and support, current and past, is documented below.
 
 As all the apps include developers based in the department of Population Health Sciences, University of Leicester, they are all **supported by the NIHR Applied Research Collaboration East Midlands (ARC EM) and Leicester NIHR Biomedical Research Centre (BRC)**.
-
-### MetaInsight
-_Current funding_
-* **NIHR Applied Research Collaboration East Midlands (ARC EM) & NIHR Biomedical Research Centre (BRC)** (Naomi Bradbury, Tom Morris, Janion Nevill)
-
-_Past funding_
-* **NIHR Complex Reviews Support Unit**, funded by the NIHR (project number 14/178/29)
 
 ### MetaDTA
 _Past funding_
@@ -27,6 +20,20 @@ _Current funding_
 _Past funding_
 * **NIHR Complex Reviews Support Unit**, funded by the NIHR (project number 14/178/29)
 * **NIHR Systematic Review Fellowship** (NIHR-RM-SR-2017-09-023 – Enzo Cerullo)
+
+### MetaInsight
+_Current funding_
+* **NIHR Applied Research Collaboration East Midlands (ARC EM) & NIHR Biomedical Research Centre (BRC)** (Naomi Bradbury, Tom Morris, Janion Nevill)
+
+_Past funding_
+* **NIHR Complex Reviews Support Unit**, funded by the NIHR (project number 14/178/29)
+
+### MetaPairwise
+_Current funding_
+* **NIHR Applied Research Collaboration East Midlands (ARC EM) & NIHR Biomedical Research Centre (BRC)** (Janion Nevill)
+
+_Past funding_
+* **NIHR Complex Reviews Support Unit**, funded by the NIHR (project number 14/178/29)
 
 ### MetaImpact
 _Past funding_
