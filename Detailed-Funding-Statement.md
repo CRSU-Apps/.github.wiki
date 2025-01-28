@@ -23,6 +23,7 @@ _Past funding_
 
 ### MetaInsight
 _Current funding_
+* **Wellcome Trust [313433/Z/24/Z] in collaboration with the Chan Zuckerberg Initiative (CZI) under the funding call Essential Open Source Software for Science, cycle 6 (Enzo Cerullo, Tom Morris, Janion Nevill)
 * **NIHR Applied Research Collaboration East Midlands (ARC EM) & NIHR Biomedical Research Centre (BRC)** (Naomi Bradbury, Tom Morris, Janion Nevill)
 
 _Past funding_
